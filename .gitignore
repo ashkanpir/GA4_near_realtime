@@ -1,0 +1,19 @@
+# Python
+*.pyc
+__pycache__/
+
+# Virtual environment
+.venv/
+venv/
+.env
+
+# Logs
+**/logs/
+*.log
+logs/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store

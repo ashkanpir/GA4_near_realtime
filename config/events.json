@@ -1,0 +1,6 @@
+[
+  "login", "login_submit", "login_error",
+  "registration", "registration_submit", "registration_error",
+  "deposit_initiated", "deposit_success", "deposit_failed",
+  "casino_bet_placed", "sb_bet_placed"
+]

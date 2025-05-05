@@ -25,3 +25,7 @@ output/*
 # Ignore notebook checkpoints
 .ipynb_checkpoints/
 run_every_5_minutes.sh
+output/*.twbr
+output/*.hyper
+output/realtime_30min_all_brands_long.csv
+run_every_5_minutes.sh

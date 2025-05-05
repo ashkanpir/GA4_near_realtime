@@ -2,18 +2,26 @@
 *.pyc
 __pycache__/
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 .env
 
-# Logs
+# Logs and temp
 **/logs/
 *.log
 logs/
+*.twbr
 
-# PyCharm
+# Output artifacts (unless final .twbx or .hyper)
+output/*
+!output/Real_Time_Preliminary_Auto.twbx
+!output/realtime_30min_all_brands_long.hyper
+
+# PyCharm and macOS
 .idea/
-
-# macOS
 .DS_Store
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+run_every_5_minutes.sh
